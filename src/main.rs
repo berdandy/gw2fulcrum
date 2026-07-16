@@ -12,10 +12,21 @@ pub struct Args {
     verbose: bool,
 
     #[arg(short, long)]
+    quiet: bool,
+
+    #[arg(short, long)]
     show_notes: bool,
 
     #[arg(short, long)]
+    deps: bool,
+
+    #[arg(short, long)]
     invert: bool,
+
+    /// optional header string to print before changelist (helpful for appending)
+    /// if quiet is used, will not print unless changes detected
+    #[arg(long)]
+    header: Option<String>,
 
     /// update note file, in the format of: "(SKILL_OR_TRAIT_NAME): (NOTES)"
     update_path: String,
@@ -41,14 +52,20 @@ fn main() {
             let gear = chatr::GearTemplate::parse_string(&contents).expect("Error parsing gear");
 
             let dep = BuildDependencies::from_templates(&gear, &build);
+            if args.deps {
+                println!("{:?}", dep);
+            }
             if let Some(notes) = update.affects(&dep) {
-                if args.verbose || args.show_notes || args.builds.len() == 1 {
+                if args.verbose || args.show_notes || (args.builds.len() == 1 && ! args.quiet) {
+                    if let Some(ref header) = args.header {
+                        println!("\n{}\n", header);
+                    }
                     println!("{} was changed: {}", file_path.clone(), notes);
                 } else if ! args.invert {
                     println!("{}", file_path.clone());
                 }
             } else {
-                if args.verbose || args.builds.len() == 1 {
+                if args.verbose || (args.builds.len() == 1 && ! args.quiet) {
                     println!("{} was unchanged", file_path.clone());
                 } else if args.invert {
                     println!("{}", file_path.clone());
