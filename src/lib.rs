@@ -92,14 +92,14 @@ impl BalanceUpdate {
         for change in &self.changes {
             for dep_trait in &dependencies.traits {
                 if change.tr == *dep_trait {
-                    notes.push_str("\n\t");
+                    notes.push_str("\n - ");
                     notes.push_str(&change.note);
                     // return Some(&change.note)
                 }
             }
             for dep_skill in &dependencies.skills {
                 if change.sk == *dep_skill {
-                    notes.push_str("\n\t");
+                    notes.push_str("\n - ");
                     notes.push_str(&change.note);
                     // return Some(&change.note)
                 }
