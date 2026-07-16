@@ -5,17 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## 0.2.1 (2026-01-25)
+## 0.2.2 (2026-07-15)
 
-### Chore
+### Other
 
- - <csr-id-a8cbafa47319af8bd3d0647722ad81b1cf8c7609/> fixing chatr dep
+ - <csr-id-04b345e18267fef62440727eae9d0058cdbe40ac/> added quiet option for commandline script needs
 
 ### Commit Statistics
 
 <csr-read-only-do-not-edit/>
 
- - 1 commit contributed to the release.
+ - 7 commits contributed to the release.
  - 1 commit was understood as [conventional](https://www.conventionalcommits.org).
  - 0 issues like '(#ID)' were seen in commit messages
 
@@ -26,6 +26,39 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 <details><summary>view details</summary>
 
  * **Uncategorized**
+    - Version bump ([`c58cadb`](https://github.com/berdandy/gw2fulcrum/commit/c58cadbfa3781da2d2db4222ff3a08ded02447e5))
+    - Chatr back to non-local ([`3c2e603`](https://github.com/berdandy/gw2fulcrum/commit/3c2e603e804f314682243b8335e7ba63d7c059c2))
+    - Version bump ([`a396a36`](https://github.com/berdandy/gw2fulcrum/commit/a396a365bdaaf2639e211fb67dc427766217b034))
+    - Added quiet option for commandline script needs ([`04b345e`](https://github.com/berdandy/gw2fulcrum/commit/04b345e18267fef62440727eae9d0058cdbe40ac))
+    - Changed notes output to bulleted markdown ([`fc97df3`](https://github.com/berdandy/gw2fulcrum/commit/fc97df3b14d01ea95f90274475461a67ed02369d))
+    - Updated api cache ([`1cb05c1`](https://github.com/berdandy/gw2fulcrum/commit/1cb05c1e309fc3c12ad3f6b0c812ead4bab25f77))
+    - Added --show-notes option ([`a5451d9`](https://github.com/berdandy/gw2fulcrum/commit/a5451d9f8c0882d4ad35ed45f5ce062f90d99c22))
+</details>
+
+## 0.2.1 (2026-01-25)
+
+<csr-id-a8cbafa47319af8bd3d0647722ad81b1cf8c7609/>
+
+### Chore
+
+ - <csr-id-a8cbafa47319af8bd3d0647722ad81b1cf8c7609/> fixing chatr dep
+
+### Commit Statistics
+
+<csr-read-only-do-not-edit/>
+
+ - 2 commits contributed to the release.
+ - 1 commit was understood as [conventional](https://www.conventionalcommits.org).
+ - 0 issues like '(#ID)' were seen in commit messages
+
+### Commit Details
+
+<csr-read-only-do-not-edit/>
+
+<details><summary>view details</summary>
+
+ * **Uncategorized**
+    - Release gw2fulcrum v0.2.1 ([`9c0160d`](https://github.com/berdandy/gw2fulcrum/commit/9c0160d6b6ff7fa5ef44f166a826b0f2e716948d))
     - Fixing chatr dep ([`a8cbafa`](https://github.com/berdandy/gw2fulcrum/commit/a8cbafa47319af8bd3d0647722ad81b1cf8c7609))
 </details>
 
